@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="613" height="394" viewBox="0 0 613 394" role="img" aria-labelledby="title description">
+  <title id="title">K-means vs. Gaussian mixtures · Architecture and data flow</title>
+  <desc id="description">datasets.py 3 adversarial datasets → compare.py KMeans + GMM fits. compare.py KMeans + GMM fits → ARI table + soft-assignment demo stdout. compare.py KMeans + GMM fits → kmeans_vs_gmm.png 2 x 3 scatter grid.</desc>
+  <style>
+    svg{--bg:#f8fafc;--outline:#c8d7e6;--surface:#fff;--ink:#102947;--soft:#38516c;--border:#a4b9cf;--inverted:#fff;--slate:#526e8a;--cluster:#eef3f9;--tile:#fff}
+    .blue{color:#255cbd}.green{color:#007569}.violet{color:#6747b3}.amber{color:#aa4d11}.red{color:#af3947}.ink{color:var(--ink)}.gray{color:var(--slate)}
+    .page{fill:var(--bg);stroke:var(--outline);stroke-width:1.8}.panel{fill:var(--cluster);stroke:var(--border);stroke-width:1.5;stroke-dasharray:6 5}
+    .node{fill:var(--surface);stroke:currentColor;stroke-opacity:.62;stroke-width:1.8}
+    text{font-family:"Segoe UI","Helvetica Neue",Arial,sans-serif;text-anchor:middle;font-size:18px;font-weight:600;fill:var(--ink)}
+    .sub{font-size:17px;font-weight:400;fill:var(--soft)}.head{font-size:17px;fill:var(--soft)}.badge{font-size:16px;fill:currentColor}
+    .edge,.glyph{stroke:currentColor;stroke-width:2.65;fill:none;stroke-linecap:round;stroke-linejoin:round}
+    .dash{stroke-dasharray:7 6}.edge-bg{stroke:var(--bg);stroke-width:6;fill:none}.arrow{fill:currentColor;stroke:currentColor;stroke-width:1;stroke-linejoin:round}
+    .well{fill:currentColor;fill-opacity:.10}.pill{fill:var(--tile);stroke:currentColor;stroke-opacity:.36;stroke-width:1.2}
+    .ink .node{fill:var(--ink);stroke:var(--ink)}.ink text{fill:var(--inverted)}.ink use{color:var(--inverted)}.ink .well{fill:var(--inverted);fill-opacity:.15}
+    @media(prefers-color-scheme:dark){
+      svg{--bg:#0e1928;--outline:#344862;--surface:#1a2b41;--ink:#e2efff;--soft:#c4d4e9;--border:#526b88;--inverted:#10213a;--slate:#a3bad2;--cluster:#132235;--tile:#14243a}
+      .blue{color:#94baff}.green{color:#64dfc6}.violet{color:#c4adff}.amber{color:#ffbc7f}.red{color:#ff9eac}
+    }
+  </style>
+  <defs>
+    <g id="i-grid" class="glyph"><rect x="5" y="5" width="38" height="38" rx="5"/><path d="M5 17h38M5 30h38M18 5v38m13-38v38"/></g>
+    <g id="i-scale" class="glyph"><path d="M24 5v36m-10 1h20M6 12h36M10 12 2 29q8 10 16 0Zm28 0-8 17q8 10 16 0ZM2 29h16m12 0h16"/></g>
+  </defs>
+  <rect x="1" y="1" width="611" height="392" rx="22" class="page"/>
+  <g transform="translate(26 26)">
+    <g class="gray"><path d="M283,76.33 C283,85.97 283,96.51 283,106.72" class="edge-bg"/><path d="M283,76.33 C283,85.97 283,96.51 283,106.72" class="edge"/><polygon class="arrow" points="286.61,106.58 283,116.88 279.4,106.58"/></g>
+    <g class="gray"><path d="M240.88,197.4 C228.63,208.28 214.94,220.43 201.61,232.26" class="edge-bg"/><path d="M240.88,197.4 C228.63,208.28 214.94,220.43 201.61,232.26" class="edge"/><polygon class="arrow" points="204.07,234.9 193.97,239.05 199.28,229.51"/></g>
+    <g class="gray"><path d="M325.13,197.4 C341.43,211.88 360.26,228.6 377.43,243.84" class="edge-bg"/><path d="M325.13,197.4 C341.43,211.88 360.26,228.6 377.43,243.84" class="edge"/><polygon class="arrow" points="379.62,240.96 384.93,250.5 374.83,246.35"/></g>
+    <g class="ink"><rect class="node" x="151.5" y="0.01" width="263" height="76" rx="14"/><circle class="well" cx="182.5" cy="38.01" r="20"/><use xlink:href="#i-grid" transform="translate(169.3,24.81) scale(.55)"/><text x="304" y="32.51" class="main">datasets.py</text><text x="304" y="55.51" class="sub">3 adversarial datasets</text></g>
+    <g class="violet"><rect class="node" x="158.5" y="121.01" width="249" height="76" rx="14"/><circle class="well" cx="189.5" cy="159.01" r="20"/><use xlink:href="#i-scale" transform="translate(176.3,145.81) scale(.55)"/><text x="304" y="153.51" class="main">compare.py</text><text x="304" y="176.51" class="sub">KMeans + GMM fits</text></g>
+    <g class="green"><rect class="node" x="0" y="242.01" width="272" height="99" rx="14"/><circle class="well" cx="31" cy="291.51" r="20"/><use xlink:href="#i-grid" transform="translate(17.8,278.31) scale(.55)"/><text x="157" y="274.51" class="main">ARI table +</text><text x="157" y="297.51" class="main">soft-assignment demo</text><text x="157" y="320.51" class="sub">stdout</text></g>
+    <g class="green"><rect class="node" x="299.5" y="253.51" width="261" height="76" rx="14"/><circle class="well" cx="330.5" cy="291.51" r="20"/><use xlink:href="#i-grid" transform="translate(317.3,278.31) scale(.55)"/><text x="451" y="286.01" class="main">kmeans_vs_gmm.png</text><text x="451" y="309.01" class="sub">2 x 3 scatter grid</text></g>
+  </g>
+</svg>
