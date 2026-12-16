@@ -1,7 +1,7 @@
-# kmeans-vs-gmm
+# K-means vs. Gaussian mixtures
 
-A runnable, measurable comparison of KMeans and Gaussian Mixture Models on
-three synthetic datasets built specifically to break KMeans' assumptions.
+Compare K-means with Gaussian mixture models on three synthetic
+datasets. Inspect how cluster shape and overlap affect the assignments.
 
 ## What it shows
 
@@ -22,7 +22,7 @@ labels, and prints a soft-assignment demo: for a boundary point, KMeans
 returns an all-or-nothing cluster id while the GMM returns calibrated
 membership probabilities.
 
-## CODE MAP
+## Code map
 
 | File | Responsibility |
 | --- | --- |
@@ -32,12 +32,7 @@ membership probabilities.
 
 ## Architecture
 
-```mermaid
-flowchart LR
-    D[datasets.py<br/>3 adversarial datasets] --> C[compare.py<br/>KMeans + GMM fits]
-    C --> S[ARI table + soft-assignment demo<br/>stdout]
-    C --> F[kmeans_vs_gmm.png<br/>2 x 3 scatter grid]
-```
+![K-means vs. Gaussian mixtures · Architecture and data flow](docs/architecture.svg)
 
 ## Run it
 
